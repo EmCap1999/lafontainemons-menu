@@ -1,5 +1,16 @@
 # Changelog
 
+## [1.6.1](https://github.com/EmCap1999/lafontainemons-menu/compare/v1.6.0...v1.6.1) (2026-12-23)
+
+
+### Dependencies
+
+* **node:** bump express from 5.2.1 to 5.3.0 in the express group ([#397](https://github.com/EmCap1999/lafontainemons-menu/issues/397)) ([785fba9](https://github.com/EmCap1999/lafontainemons-menu/commit/785fba9d708356978aa505285884e28da851cde2))
+* **node:** bump the react group across 1 directory with 3 updates ([#399](https://github.com/EmCap1999/lafontainemons-menu/issues/399)) ([5cda598](https://github.com/EmCap1999/lafontainemons-menu/commit/5cda598040bd964f130f48cf8bad67d9ef39fb47))
+* **node:** bump the shadcn group across 1 directory with 2 updates ([#398](https://github.com/EmCap1999/lafontainemons-menu/issues/398)) ([92c9b56](https://github.com/EmCap1999/lafontainemons-menu/commit/92c9b56fa250598c5ecc98865164617812b83310))
+* **node:** bump the tailwind group across 1 directory with 2 updates ([#404](https://github.com/EmCap1999/lafontainemons-menu/issues/404)) ([616a3c6](https://github.com/EmCap1999/lafontainemons-menu/commit/616a3c6c2bf1fac641eb3ac86295c79551da9811))
+* **node:** bump the vite group with 2 updates ([#394](https://github.com/EmCap1999/lafontainemons-menu/issues/394)) ([9ff2906](https://github.com/EmCap1999/lafontainemons-menu/commit/9ff2906fd73ae7a53e995c33ca645b24fd583671))
+
 ## [1.6.0](https://github.com/EmCap1999/lafontainemons-menu/compare/v1.5.2...v1.6.0) (2026-11-09)
 
 
