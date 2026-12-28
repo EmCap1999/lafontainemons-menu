@@ -25,11 +25,11 @@
 	},
 	"license": "ISC",
 	"devDependencies": {
-		"@biomejs/biome": "2.5.15",
+		"@biomejs/biome": "2.6.12",
 		"@types/node": "^26.6.6",
 		"dotenv": "^17.4.2",
 		"tsx": "^4.23.15",
-		"turbo": "^2.11.6"
+		"turbo": "^2.11.17"
 	},
 	"dependencies": {
 		"esbuild": "^0.28.1"
