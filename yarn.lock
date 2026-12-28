@@ -1243,12 +1243,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@base-ui/react@npm:^1.9.0":
-  version: 1.9.0
-  resolution: "@base-ui/react@npm:1.9.0"
+"@base-ui/react@npm:^1.10.0":
+  version: 1.10.0
+  resolution: "@base-ui/react@npm:1.10.0"
   dependencies:
     "@babel/runtime": "npm:^7.29.7 || ^8.0.0"
-    "@base-ui/utils": "npm:0.5.0"
+    "@base-ui/utils": "npm:0.6.0"
     "@floating-ui/react-dom": "npm:^2.1.9"
     "@floating-ui/utils": "npm:^0.2.12"
     use-sync-external-store: "npm:^1.7.0"
@@ -1265,13 +1265,13 @@ __metadata:
       optional: true
     date-fns:
       optional: true
-  checksum: 10c0/0495ec9026ad2f5f04580865a1b40c2899b2475d77472d3dcb8b688b1a2a949e14493cc50adb4dd7d33970caef7845ef4a0b93184a8299ed78bda7ff7c288847
+  checksum: 10c0/cb2e1f23cf5eeb409a6a05a34bfcb41896b830922d34028940885d21217061b2f107b9a2f09e6d0e02c3c7e706cabc461e5d9176b623ea5968e023c6e557af06
   languageName: node
   linkType: hard
 
-"@base-ui/utils@npm:0.5.0":
-  version: 0.5.0
-  resolution: "@base-ui/utils@npm:0.5.0"
+"@base-ui/utils@npm:0.6.0":
+  version: 0.6.0
+  resolution: "@base-ui/utils@npm:0.6.0"
   dependencies:
     "@babel/runtime": "npm:^7.29.7 || ^8.0.0"
     "@floating-ui/utils": "npm:^0.2.12"
@@ -1284,7 +1284,7 @@ __metadata:
   peerDependenciesMeta:
     "@types/react":
       optional: true
-  checksum: 10c0/864b572ea60ea557bfdc63ff056026ed585cce4f35e4996c63e86503944befa3d9bc41e8f1da847e1273d8ac0b2f55210eecff936c3cfb1e0ea7ba9bfc5c5b5b
+  checksum: 10c0/0a4e8f6791e1442508703053af7a9064bf44b39a5a6c71ac34571a2182ccc0db942da12c3e43391132e501bf4b5a28bcf28eb653143192cea5a6b5276033b178
   languageName: node
   linkType: hard
 
@@ -5232,7 +5232,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "frontend@workspace:frontend"
   dependencies:
-    "@base-ui/react": "npm:^1.9.0"
+    "@base-ui/react": "npm:^1.10.0"
     "@fontsource-variable/geist": "npm:^5.3.0"
     "@lafontaine/backend": "npm:*"
     "@tailwindcss/vite": "npm:^4.3.5"
@@ -5242,12 +5242,12 @@ __metadata:
     "@vitejs/plugin-react": "npm:^6.3.0"
     class-variance-authority: "npm:^0.7.1"
     clsx: "npm:^2.1.1"
-    lucide-react: "npm:^1.76.0"
+    lucide-react: "npm:^1.96.0"
     react: "npm:^19.3.1"
     react-dom: "npm:^19.3.1"
     react-icons: "npm:^5.7.0"
     shadcn: "npm:^4.21.1"
-    tailwind-merge: "npm:^3.7.1"
+    tailwind-merge: "npm:^3.7.3"
     tailwindcss: "npm:^4.3.5"
     tw-animate-css: "npm:^1.5.0"
     typescript: "npm:~6.0.2"
@@ -6467,16 +6467,16 @@ __metadata:
   languageName: node
   linkType: hard
 
-"lucide-react@npm:^1.76.0":
-  version: 1.76.0
-  resolution: "lucide-react@npm:1.76.0"
+"lucide-react@npm:^1.96.0":
+  version: 1.96.0
+  resolution: "lucide-react@npm:1.96.0"
   peerDependencies:
     "@types/react": "*"
     react: ^16.5.1 || ^17.0.0 || ^18.0.0 || ^19.0.0
   peerDependenciesMeta:
     "@types/react":
       optional: true
-  checksum: 10c0/73d734d1e256eebd7e3306f3411b0db25d9a7552982d2f2d449fbab1257f9637cb82053af5dfc4c8679c1676da8e4f5190f34e74770d29b6eef796f6104d45d0
+  checksum: 10c0/91c6a502faab2f5c74516feab32cbc6caecb6bafb2b9a53d0366dfb0b8ed02170d9c237c8270f136eaf7ccfe56754c6354c115b7ede9a22e6b0e76d0ebb30374
   languageName: node
   linkType: hard
 
@@ -8176,10 +8176,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"tailwind-merge@npm:^3.7.1":
-  version: 3.7.1
-  resolution: "tailwind-merge@npm:3.7.1"
-  checksum: 10c0/ff35907809ab2712a652fc9a9dfa89a215bb0f7a8065071cffc806076d7a143dc2ed8271be84b98d31004984b5dfdca7ec2276d121085322e55abe68b4e80ac5
+"tailwind-merge@npm:^3.7.3":
+  version: 3.7.3
+  resolution: "tailwind-merge@npm:3.7.3"
+  checksum: 10c0/df4416035adf670ca344a1cdb5ec2c3fa2a87800d3bf9f441a4a19fc239640f272874cf02f215d8f79937e8edc7d3e69e09d91dce1a80dc8d40840f8fa91acc0
   languageName: node
   linkType: hard
 
